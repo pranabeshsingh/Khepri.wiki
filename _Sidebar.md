@@ -1,10 +1,10 @@
 ### 🪲 Khepri Docs
 
-* **[[Home]]**
-* **[[Telegram-Bot-Setup|Telegram Bot Setup]]**
-* **[[Bot-Commands-and-Tools|Commands & Tools]]**
-* **[[Web-Portal-Guide|Management Portal]]**
-* **[[Architecture-and-Deployment|Architecture & Deployment]]**
+* **[Home](Home)**
+* **[Telegram Bot Setup](Telegram-Bot-Setup)**
+* **[Bot Commands & Tools](Bot-Commands-and-Tools)**
+* **[Management Portal Guide](Web-Portal-Guide)**
+* **[Architecture & Deployment](Architecture-and-Deployment)**
 
 ---
 * [GitHub Repository](https://github.com/pranabeshsingh/Khepri)
