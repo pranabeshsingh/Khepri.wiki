@@ -11,6 +11,8 @@ When configuring your bot in Telegram, open **[@BotFather](https://t.me/BotFathe
 ```text
 start - Open Khepri and view quick menu
 help - Show all commands and features
+init - Setup personal profile and preferences
+clear - Clear conversation context memory
 time - Current date, time, and timezone
 tasks - View active tasks and reminders
 add - Add a new task or scheduled reminder
